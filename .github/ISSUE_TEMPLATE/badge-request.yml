@@ -45,6 +45,11 @@ body:
         - "CogniPilot Gold Member 2026 (gold-member-2026)"
         - "CogniPilot Silver Member 2026 (silver-member-2026)"
         - "CogniPilot TSC Member 2026 (tsc-member-2026)"
+        - "CogniPilot Board of Directors 2027 (board-of-directors-2027)"
+        - "CogniPilot Bronze Member 2027 (bronze-member-2027)"
+        - "CogniPilot Gold Member 2027 (gold-member-2027)"
+        - "CogniPilot Silver Member 2027 (silver-member-2027)"
+        - "CogniPilot TSC Member 2027 (tsc-member-2027)"
     validations:
       required: true
 
